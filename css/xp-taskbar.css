@@ -1,0 +1,221 @@
+/* === Taskbar === */
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  background: linear-gradient(180deg, #3c8df3, #245edb 8%, #1954c9 50%, #2662d9 94%, #4893e7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  z-index: 999;
+  border-top: 2px solid #5cacf5;
+}
+
+.start-btn {
+  background: linear-gradient(180deg, #3c9a30, #257819);
+  border: 1px solid #2a7520;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 12px 4px 8px;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: Tahoma, sans-serif;
+  text-shadow: 0 1px 1px #0006;
+  margin-right: 6px;
+}
+
+.start-btn i {
+  font-size: 16px;
+}
+
+/* === Start Menu === */
+.start-menu {
+  display: none;
+  position: fixed;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 240px;
+  background: #fff;
+  border: 2px solid #1f3fa6;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 3px 3px 10px rgba(0,0,0,.4);
+  z-index: 1000;
+  font-family: Tahoma, sans-serif;
+  overflow: hidden;
+}
+
+.start-menu.open {
+  display: block;
+}
+
+.start-menu-header {
+  background: linear-gradient(180deg, #1f6ce0, #1249aa);
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  text-shadow: 0 1px 2px #0006;
+}
+
+.start-menu-header img {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  border: 2px solid #fff;
+  object-fit: cover;
+}
+
+.start-menu-body {
+  background: #fff;
+  padding: 6px 0;
+}
+
+.start-menu-programs {
+  padding: 2px 0;
+}
+
+.start-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  font-size: 11px;
+  color: #000;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.start-menu-item:hover {
+  background: #2b71b8;
+  color: #fff;
+}
+
+.start-menu-item i {
+  font-size: 16px;
+  width: 20px;
+  text-align: center;
+}
+
+.start-menu-footer {
+  background: linear-gradient(180deg, #1f6ce0, #1249aa);
+  padding: 6px 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.shutdown-btn {
+  background: linear-gradient(180deg, #e85545, #c62a1a);
+  border: 1px solid #8b1a10;
+  color: #fff;
+  font-family: Tahoma, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-shadow: 0 1px 1px #0006;
+}
+
+.shutdown-btn:hover {
+  background: linear-gradient(180deg, #ff6a58, #d93525);
+}
+
+.shutdown-btn i {
+  font-size: 12px;
+}
+
+.task-item {
+  background: linear-gradient(180deg, #3c8df3, #2060cc);
+  border: 1px solid #1b4eb3;
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 12px;
+  margin: 0 1px;
+  cursor: default;
+  font-family: Tahoma, sans-serif;
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-item.active {
+  background: linear-gradient(180deg, #fff, #d6dff5);
+  color: #000;
+  border-color: #7f9db9;
+}
+
+.taskbar-right {
+  margin-left: 6px;
+  background: #0e50b7;
+  border-left: 1px solid #1665d8;
+  padding: 2px 10px;
+  color: #fff;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* === Clock Popup === */
+.clock-popup {
+  display: none;
+  position: fixed;
+  bottom: 36px;
+  right: 50%;
+  transform: translateX(50%);
+  width: 180px;
+  background: #ece9d8;
+  border: 2px solid #1f3fa6;
+  border-radius: 6px 6px 0 0;
+  box-shadow: 3px 3px 10px rgba(0,0,0,.4);
+  z-index: 1000;
+  font-family: Tahoma, sans-serif;
+  padding: 12px;
+  text-align: center;
+}
+
+.clock-popup.open {
+  display: block;
+}
+
+.clock-popup-time {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: 2px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.clock-popup-separator {
+  height: 1px;
+  background: #a0a0a0;
+  margin: 8px 0;
+}
+
+.clock-popup-day {
+  font-size: 12px;
+  color: #333;
+  margin-bottom: 2px;
+}
+
+.clock-popup-date {
+  font-size: 12px;
+  color: #333;
+  font-weight: 700;
+}

@@ -1,0 +1,98 @@
+/* === Sidebar (Explorer-like) === */
+.xp-body {
+  display: flex;
+  min-height: 480px;
+}
+
+.sidebar {
+  width: 180px;
+  background: linear-gradient(180deg, #6b89d4, #4b6bbf 50%, #3c5dab);
+  padding: 0;
+  color: #fff;
+  flex-shrink: 0;
+  border-right: 1px solid #aaa;
+}
+
+.sb-section {
+  margin: 0;
+  border-bottom: 1px solid #3c5dab;
+}
+
+.sb-header {
+  background: linear-gradient(180deg, #6f96e3, #3c6dd4);
+  padding: 6px 10px;
+  font-weight: 700;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  cursor: default;
+}
+
+.sb-header::before {
+  content: "";
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 6px solid #fff;
+  margin-right: 6px;
+}
+
+.sb-body {
+  background: linear-gradient(180deg, #c1d3f4, #d6e1f5);
+  padding: 8px 10px;
+  color: #000;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.sb-body a {
+  color: #1a45b5;
+  text-decoration: none;
+  display: block;
+}
+
+.sb-body a:hover {
+  text-decoration: underline;
+}
+
+.sb-body a.active {
+  font-weight: 700;
+  color: #000;
+}
+
+/* Avatar */
+.avatar-area {
+  background: linear-gradient(180deg, #c1d3f4, #d6e1f5);
+  text-align: center;
+  padding: 12px 10px;
+}
+
+.avatar-area img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 2px solid #7f9db9;
+  box-shadow: 1px 1px 3px #0003;
+}
+
+.avatar-area p {
+  margin-top: 5px;
+  font-size: 10px;
+  color: #444;
+}
+
+/* Status */
+.status-box {
+  background: linear-gradient(180deg, #c1d3f4, #d6e1f5);
+  padding: 8px 10px;
+  font-size: 11px;
+  color: #333;
+  border-bottom: 1px solid #3c5dab;
+}
+
+.status-online {
+  color: #1a8b1a;
+  font-weight: 700;
+}

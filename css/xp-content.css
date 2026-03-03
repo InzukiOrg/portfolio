@@ -1,0 +1,117 @@
+/* === Main Content Area === */
+.main-content {
+  flex: 1;
+  background: #fff;
+  padding: 16px 20px;
+  color: #000;
+  overflow: auto;
+}
+
+.main-content h2 {
+  font-size: 14px;
+  color: #1a45b5;
+  margin: 14px 0 6px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #ccc;
+}
+
+.main-content h2:first-child {
+  margin-top: 0;
+}
+
+.main-content p {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+/* Skills (XP button style) */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.skills span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(180deg, #fff, #f0ede4);
+  border: 1px solid #aaa;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: default;
+  border-radius: 0;
+}
+
+.skills span i {
+  font-size: 18px;
+}
+
+.skills span:hover {
+  background: linear-gradient(180deg, #e8f0ff, #c1d3f4);
+  border-color: #316ac5;
+}
+
+/* Project / Experience box */
+.project {
+  background: #f0f4ff;
+  border: 1px solid #7f9db9;
+  padding: 8px 10px;
+  margin: 6px 0;
+  border-radius: 0;
+}
+
+.project b {
+  color: #1a45b5;
+}
+
+.project .tags {
+  color: #666;
+  font-size: 10px;
+  margin-top: 2px;
+}
+
+.project ul {
+  margin: 4px 0 0 16px;
+  line-height: 1.7;
+}
+
+/* Contact links */
+.contact a {
+  color: #1a45b5;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+  color: #c00;
+}
+
+/* Nav buttons (index page) */
+.nav-btn {
+  display: inline-block;
+  background: linear-gradient(180deg, #fff, #e3dfd3);
+  border: 1px solid #aaa;
+  padding: 4px 12px;
+  font-size: 11px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #1a45b5;
+}
+
+.nav-btn:hover {
+  background: linear-gradient(180deg, #e8f0ff, #c1d3f4);
+  border-color: #316ac5;
+}
+
+/* Quote */
+.quote {
+  margin-top: 16px;
+  padding: 8px;
+  background: #ffffcc;
+  border: 1px solid #e0d890;
+  font-style: italic;
+  color: #555;
+  font-size: 11px;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="InZuKi — Backend-heavy full-stack разработчик. Laravel, Vue 3, Docker, PostgreSQL.">
+  <meta property="og:title" content="InZuKi — Full-Stack Developer">
+  <meta property="og:description" content="Backend-heavy full-stack разработчик. Laravel, Vue 3, Docker, PostgreSQL.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/photo.png" type="image/png">
+  <title>InZuKi — Главная</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/xp-base.css">
+  <link rel="stylesheet" href="css/xp-window.css">
+  <link rel="stylesheet" href="css/xp-sidebar.css">
+  <link rel="stylesheet" href="css/xp-content.css">
+  <link rel="stylesheet" href="css/xp-taskbar.css">
+</head>
+<body>
+
+<div class="xp-window">
+
+  <div class="titlebar">
+    <span class="titlebar-text"><i class="fa-solid fa-globe"></i> Главная — Народный Браузер</span>
+    <div class="titlebar-btns">
+      <div class="tb tb-min">&#9644;</div>
+      <div class="tb tb-max">&#9723;</div>
+      <div class="tb tb-close">&#10005;</div>
+    </div>
+  </div>
+
+  <div class="addressbar">
+    <label>Address</label>
+    <input type="text" value="" id="address-input">
+    <button class="back-btn">&#9664; Back</button><button class="go-btn">Go</button>
+  </div>
+
+  <div class="xp-body">
+    <div class="sidebar" id="xp-sidebar"></div>
+
+    <div class="main-content">
+
+      <h2>Добро пожаловать!</h2>
+      <p>Backend-heavy full-stack разработчик с опытом разработки и поддержки коммерческих и внутренних веб-проектов. Основной фокус — backend на Laravel, на фронтенде — Vue 3.</p>
+      <p>Самостоятельно разрабатывал, запускал и сопровождал проекты в production: Docker, Nginx, SSL, CI/CD, Linux.</p>
+
+      <div class="quote" style="margin:12px 0">
+        &#171; Хороший код — это код, который не нужно объяснять &#187;
+      </div>
+
+      <h2>Быстрые ссылки</h2>
+      <div class="skills">
+        <a href="about.html" class="nav-btn">&#128196; Обо мне</a>
+        <a href="experience.html" class="nav-btn">&#128188; Опыт</a>
+        <a href="skills.html" class="nav-btn">&#128295; Скиллы</a>
+        <a href="projects.html" class="nav-btn">&#128187; Проекты</a>
+      </div>
+
+      <h2>Связаться со мной</h2>
+      <div class="contact">
+        <p><i class="fa-brands fa-telegram" style="color:#26A5E4"></i> Telegram: <a href="https://t.me/Denis_Kutepov">@Denis_Kutepov</a></p>
+        <p><i class="fa-brands fa-github" style="color:#333"></i> GitHub: <a href="https://github.com/InzukiOrg">InzukiOrg</a></p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="statusbar">
+    <div class="left">&#128274; Done</div>
+    <div class="right">&#127760; Internet | best viewed 1024x768</div>
+  </div>
+
+</div>
+
+<div class="taskbar">
+  <button class="start-btn">Start</button>
+  <div class="task-item active">&#128194; InZuKi — Главная</div>
+  <div class="taskbar-right">
+    <span>&#128264;</span>
+    <span id="xp-clock"></span>
+  </div>
+</div>
+
+<script src="js/sidebar.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/clock.js"></script>
+</body>
+</html>
