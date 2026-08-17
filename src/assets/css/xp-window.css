@@ -1,6 +1,7 @@
 /* === XP Window Chrome === */
 .xp-window {
   width: 800px;
+  height: 560px;
   position: absolute;
   left: 50%;
   top: 30px;
@@ -10,10 +11,27 @@
   box-shadow: 2px 2px 10px #00000066;
   background: #ece9d8;
   z-index: 100;
+  display: flex;
+  flex-direction: column;
 }
 
 .xp-window.dragging {
   transform: none;
+}
+
+.xp-window.maximized {
+  position: fixed !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 100% !important;
+  height: calc(100vh - 36px) !important;
+  transform: none !important;
+  border-radius: 0;
+  border-width: 0 0 2px;
+}
+
+.xp-window.maximized .titlebar {
+  border-radius: 0;
 }
 
 /* Titlebar */
@@ -62,10 +80,11 @@
 }
 
 .tb-max {
-  background: linear-gradient(180deg, #9ab2d6, #7a96bf);
-  color: #ccc;
-  cursor: not-allowed;
-  opacity: 0.6;
+  background: linear-gradient(180deg, #3c8df3, #2663de);
+}
+
+.tb-max:hover {
+  background: linear-gradient(180deg, #5aa0f6, #3a78e8);
 }
 
 .tb-close {
@@ -189,4 +208,76 @@
 
 .statusbar .right {
   color: #888;
+}
+
+/* Resize handles */
+.xp-window .resize-handle {
+  position: absolute;
+  z-index: 2;
+}
+
+.resize-n,
+.resize-s {
+  left: 8px;
+  right: 8px;
+  height: 5px;
+}
+
+.resize-n {
+  top: -2px;
+  cursor: n-resize;
+}
+
+.resize-s {
+  bottom: -2px;
+  cursor: s-resize;
+}
+
+.resize-e,
+.resize-w {
+  top: 8px;
+  bottom: 8px;
+  width: 5px;
+}
+
+.resize-e {
+  right: -2px;
+  cursor: e-resize;
+}
+
+.resize-w {
+  left: -2px;
+  cursor: w-resize;
+}
+
+.resize-ne,
+.resize-nw,
+.resize-se,
+.resize-sw {
+  width: 10px;
+  height: 10px;
+}
+
+.resize-ne {
+  top: -2px;
+  right: -2px;
+  cursor: ne-resize;
+}
+
+.resize-nw {
+  top: -2px;
+  left: -2px;
+  cursor: nw-resize;
+}
+
+.resize-se {
+  right: -2px;
+  bottom: -2px;
+  cursor: se-resize;
+}
+
+.resize-sw {
+  left: -2px;
+  bottom: -2px;
+  cursor: sw-resize;
 }

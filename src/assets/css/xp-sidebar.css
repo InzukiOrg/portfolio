@@ -1,6 +1,7 @@
 /* === Sidebar (Explorer-like) === */
 .xp-body {
   display: flex;
+  flex: 1;
   min-height: 480px;
 }
 
