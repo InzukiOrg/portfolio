@@ -2,6 +2,8 @@
 import { ref, computed, provide, onMounted, onUnmounted } from 'vue'
 import XpSidebar from './XpSidebar.vue'
 import XpClock from './XpClock.vue'
+import PersonalizationWindow from './PersonalizationWindow.vue'
+import MusicPlayer from './MusicPlayer.vue'
 import { pageById, pageUrl, resolveAddress, views } from '../data/pages'
 import {
   GRID,
@@ -100,6 +102,11 @@ function onResetPositions() {
   store.resetAll()
   location.reload()
 }
+
+const perspOpen = computed({
+  get: () => store.windows.personalization.state === 'open',
+  set: (v) => v ? store.openWindow('personalization') : store.closeWindow('personalization'),
+})
 
 function applyBg() {
   document.body.style.background = ''
@@ -361,7 +368,9 @@ onUnmounted(() => {
 
   <div ref="desktopWidget" class="desktop-widget visible">
     <div class="desktop-widget-title"><i class="fa-solid fa-music"></i> Плеер</div>
-    <div class="desktop-widget-body"></div>
+    <div class="desktop-widget-body">
+      <MusicPlayer />
+    </div>
   </div>
 
   <div ref="xpWindow" :class="windowClasses" :style="{ zIndex: store.getZ('browser') }" @mousedown="store.focusWindow('browser')">
@@ -464,7 +473,7 @@ onUnmounted(() => {
     :style="{ left: ctxX + 'px', top: ctxY + 'px' }"
     @click.stop
   >
-    <div class="xp-ctx-item" @click="store.openWindow('personalization'); closeCtxMenu()">
+    <div class="xp-ctx-item" @click="perspOpen = true; closeCtxMenu()">
       <i class="fa-solid fa-palette"></i> Персонализация
     </div>
     <div class="xp-ctx-sep"></div>
@@ -488,6 +497,11 @@ onUnmounted(() => {
       <i class="fa-solid fa-xmark"></i> Закрыть
     </div>
   </div>
+
+  <PersonalizationWindow
+    v-model="perspOpen"
+    @select="applyBg"
+  />
 
   <div ref="startMenu" class="start-menu" :class="{ open: startMenuOpen }">
     <div class="start-menu-header">
